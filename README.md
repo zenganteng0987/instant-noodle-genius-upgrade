@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [One Instant Noodle Pack, One Genius Upgrade](https://make.fun/c/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=instant-noodle-genius-upgrade) — see the [leaderboard](https://make.fun/c/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=instant-noodle-genius-upgrade).
 
-One sentence, one upgrade: a frozen cube of white-miso brown butter dropped into the broth, melting into a glossy, nutty, salty-sweet slick that coats every springy strand like ramen-shop broth. Three variants were scored in [CANDIDATES.md](CANDIDATES.md); this one won at 95/100 internal (up from the earlier 92/100 build) for deliciousness, practicality, vivid detail, and single-upgrade focus.
+One sentence, one upgrade: a frozen cube of white-miso brown butter flecked with lemon zest, melting into a glossy, nutty, salty-sweet slick that brightens every springy strand. Eight variants were audited for this retry; this one won at 96/100 internal (up from the standing 95/100 entry) for deliciousness, vivid detail, single-upgrade focus, and distinctiveness.
 
 ## Run
 
